@@ -69,10 +69,18 @@ const data: BlogPostStructuredData = {
       {
         "href": "/blog/gifts-for-bakers-who-have-everything-cookie-wall-art/",
         "label": "Holiday Gifts for Bakers"
+      },
+      {
+        "href": "/contact/",
+        "label": "Ask About Holiday Timing"
       }
     ]
   },
   "faqs": [
+    {
+      "question": "When should I order a Christmas cookie for a gift?",
+      "answer": "Each cookie is made by hand after you order and ships within 14 days. Then it needs a few days in the mail. Plan about three weeks before Christmas. Running late? Message us before you order and we will tell you what is possible."
+    },
     {
       "question": "How big is the Jumbo Christmas Cookie?",
       "answer": "It is 16 inches wide, about 2 to 3 inches thick, and weighs 2 to 4 lbs."

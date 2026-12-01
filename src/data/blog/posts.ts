@@ -216,7 +216,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Most holiday wall signs feel flat. See how a 16 inch handmade 3D Christmas cookie sculpture brings warm christmas kitchen decor and gingerbread decor charm to your walls year after year.",
     publishedAt: "2026-09-20",
-    updatedAt: "2026-11-10",
+    updatedAt: "2026-12-01",
     author: "Erynn",
     image: "/images/products/christmas.jpg",
     imageAlt: "Jumbo Christmas cookie wall art with red and green candies for christmas kitchen decor by JOIRUSH",

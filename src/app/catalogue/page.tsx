@@ -13,7 +13,7 @@ const siteUrl = "https://joirush.com";
 export const metadata: Metadata = {
   title: "Cookies: Handmade Jumbo Cookie Wall Art",
   description:
-    "Browse all handmade jumbo cookie wall art by cookie artist Erynn: 14 to 16 inch 3D sugar cookie sculptures, $70 to $175 with free U.S. shipping.",
+    "Browse all handmade jumbo cookie wall art by cookie artist Erynn: 14 to 16 inch 3D cookie sculptures, $70 to $175 with free U.S. shipping.",
   keywords: [
     "cookies wall art",
     "oversized cookie wall decor",
@@ -59,7 +59,7 @@ function CatalogueSchema() {
     "@type": "CollectionPage",
     name: "Cookies: Handmade Jumbo Cookie Wall Art",
     description:
-      "All handmade oversized cookie wall decor: sugar cookie wall sculptures and art cookies by cookie artist Erynn.",
+      "All handmade 3D cookie sculpture wall art: sugar cookie wall sculptures and art cookies by cookie artist Erynn.",
     url: `${siteUrl}/catalogue/`,
     mainEntity: {
       "@type": "ItemList",
@@ -149,12 +149,14 @@ export default function CataloguePage() {
         <Buy4Banner className="mt-5" />
         <p className="mt-4 max-w-2xl text-chocolate-mid">
           Browse every piece of <strong>handmade cookie wall art</strong> in our shop.
-          Every sugar cookie wall sculpture is sculpted by hand from spray foam and acrylic paint by cookie artist Erynn in Daytona Beach, FL, and ships in 14 days with free U.S. shipping.
+          Each 3D cookie sculpture is sculpted by hand from spray foam and acrylic paint by cookie artist Erynn in Daytona Beach, FL, and ships in 14 days with free U.S. shipping. Hang one sugar cookie wall sculpture or mix flavors for a whole dessert wall.
         </p>
         <p className="mt-2 max-w-2xl text-sm text-chocolate-soft">
           Exploring by room or palette? Check out our{" "}
           <Link href="/kitchen-wall-art/" className="text-pink hover:underline">kitchen wall art</Link>,{" "}
-          <Link href="/colorful-wall-art/" className="text-pink hover:underline">colorful wall art</Link>, and{" "}
+          <Link href="/colorful-wall-art/" className="text-pink hover:underline">colorful wall art</Link>,{" "}
+          <Link href="/dessert-wall-art/" className="text-pink hover:underline">dessert wall art</Link>,{" "}
+          <Link href="/faux-food-wall-art/" className="text-pink hover:underline">fake food decor</Link>, and{" "}
           <Link href="/oversized-food-wall-art/" className="text-pink hover:underline">oversized food wall art</Link> guides.
         </p>
         <ul className="mt-4 flex flex-wrap gap-x-4 gap-y-1 text-sm text-chocolate-mid">

@@ -514,7 +514,7 @@ export const products: Product[] = [
       [
         {
           question: "Will my Christmas cookie arrive in time for Christmas?",
-          answer: "Each Christmas cookie is made by hand after you order and ships within 14 days, then needs a few more days in the mail. For a Christmas gift, plan about three weeks ahead. Running late? Message us before you order and we will tell you what is possible.",
+          answer: "Each Christmas cookie is made by hand after you order and ships within 14 days, then needs a few more days in the mail. For a Christmas gift, plan about three weeks ahead. If you order later than that, your cookie may arrive after Christmas. Running late? Message us before you order and we will tell you what is possible.",
         },
         {
           question: "Can I keep this Christmas cookie up after the holidays?",

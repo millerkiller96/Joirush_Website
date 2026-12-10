@@ -79,7 +79,7 @@ const data: BlogPostStructuredData = {
   "faqs": [
     {
       "question": "When should I order a Christmas cookie for a gift?",
-      "answer": "Each cookie is made by hand after you order and ships within 14 days. Then it needs a few days in the mail. Plan about three weeks before Christmas. Running late? Message us before you order and we will tell you what is possible."
+      "answer": "Each cookie is made by hand after you order and ships within 14 days. Then it needs a few days in the mail. Plan about three weeks before Christmas. If you order later than that, it may arrive after Christmas. Running late? Message us before you order and we will tell you what is possible."
     },
     {
       "question": "How big is the Jumbo Christmas Cookie?",

@@ -38,7 +38,8 @@ const data: BlogPostStructuredData = {
     "heading": "Best Fake Cookies for Kitchen and Room Walls",
     "paragraphs": [
       "For classic fake food decor above a coffee bar, try the 16 inch Giant Peanut Butter Cookie or Giant Double Chocolate Cookie.",
-      "Want a colorful treat? Pick the Rainbow Candy Cookie, or buy 4 or more fake cookies and get 10% off each cookie."
+      "Want a colorful treat? Pick the Rainbow Candy Cookie, or buy 4 or more fake cookies and get 10% off each cookie.",
+      "Dessert lovers can hang the 20 by 20 inch Cookie Ice Cream Sandwich sculpture as a big statement piece."
     ],
     "links": [
       {
@@ -52,6 +53,10 @@ const data: BlogPostStructuredData = {
       {
         "href": "/product/rainbow-candy-cookie/",
         "label": "Rainbow Candy Cookie"
+      },
+      {
+        "href": "/product/cookie-ice-cream-sandwich/",
+        "label": "Cookie Ice Cream Sandwich"
       }
     ]
   },

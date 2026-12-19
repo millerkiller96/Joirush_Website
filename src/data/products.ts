@@ -638,6 +638,7 @@ export const products: Product[] = [
   {
     slug: "cookie-ice-cream-sandwich",
     name: "Cookie Ice Cream Sandwich Wall Art | JOIRUSH",
+    seoTitle: "Cookie Ice Cream Sandwich Wall Art | 3D Dessert | JOIRUSH",
     shortName: "Ice Cream Sandwich",
     price: 175,
     compareAtPrice: 220,
@@ -682,7 +683,7 @@ export const products: Product[] = [
     description:
       "Two golden sugar cookie wall sculptures hugging a thick vanilla ice cream layer, frozen in time, permanently delicious, zero mess. It's sculptural decor with a sense of humor: a statement piece that stops conversations and starts new ones. The ultimate childhood treat as adult faux food wall art. Warning: this art cookie will become the most photographed thing in your home.",
     metaDescription:
-      "Jumbo cookie ice cream sandwich wall sculpture, handmade from spray foam and acrylic. Our biggest statement piece.",
+      "Handmade 20 by 20 inch 3D dessert wall art sculpture and fake food wall decor by cookie artist Erynn.",
     details: [
       "Statement cookie canvas, the biggest flex",
       "Cookie art + faux ice cream construction",

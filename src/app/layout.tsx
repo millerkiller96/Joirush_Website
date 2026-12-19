@@ -101,12 +101,19 @@ function OrganizationSchema() {
   const schema = {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": "https://joirush.com/#organization",
     name: site.name,
     alternateName: "Joi Rush by EBABYxo",
     url: siteUrl,
     logo: getImageUrl("/images/brand/logo.png"),
     description:
-      "Cookie art studio creating handmade sugar cookie wall sculptures and faux food wall art. Cookie artist Erynn crafts giant cookie canvas pieces and oversized dessert decor in Daytona Beach, Florida.",
+      "Cookie art studio creating handmade sugar cookie wall sculptures and faux food wall art. Cookie artist Erynn crafts 3D cookie sculptures, fake food wall decor, and oversized dessert wall art in Daytona Beach, Florida.",
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "Daytona Beach",
+      addressRegion: "FL",
+      addressCountry: "US",
+    },
     foundingLocation: {
       "@type": "Place",
       address: {
@@ -134,7 +141,14 @@ function OrganizationSchema() {
       name: site.artist,
       jobTitle: "Cookie Artist",
       description: "Handmade cookie art sculptor creating sugar cookie wall sculptures and faux food wall art",
-      knowsAbout: ["cookie art", "sugar cookie art", "faux food sculpture", "wall art"],
+      knowsAbout: [
+        "cookie art",
+        "sugar cookie art",
+        "faux food sculpture",
+        "wall art",
+        "jumbo cookie wall art",
+        "art cookies wall sculpture",
+      ],
     },
   };
 

@@ -236,6 +236,19 @@ export function ProductPageClient({ product, related }: ProductPageClientProps) 
 
             <div className="mt-8">
               <p className="text-lg leading-relaxed text-chocolate-mid">{product.description}</p>
+              {product.slug === "cookie-ice-cream-sandwich" && (
+                <p className="mt-4 text-lg leading-relaxed text-chocolate-mid">
+                  This 20 by 20 inch sculpture is handmade{" "}
+                  <Link href="/dessert-wall-art/" className="font-medium text-pink hover:underline">
+                    dessert wall art
+                  </Link>{" "}
+                  and{" "}
+                  <Link href="/faux-food-wall-art/" className="font-medium text-pink hover:underline">
+                    fake food wall decor
+                  </Link>{" "}
+                  that never melts.
+                </p>
+              )}
             </div>
 
             <div className="mt-6">

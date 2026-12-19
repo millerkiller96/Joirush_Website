@@ -93,37 +93,6 @@ const homepageFaqs = [
 ];
 
 function HomeJsonLd() {
-  const organizationSchema = {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    name: site.name,
-    url: siteUrl,
-    logo: getImageUrl("/images/brand/logo.png"),
-    description:
-      "Jumbo cookie wall art studio creating handmade sugar cookie wall sculptures, art cookies wall sculpture pieces, and faux food wall art by cookie artist Erynn in Daytona Beach, Florida.",
-    founder: {
-      "@type": "Person",
-      name: site.artist,
-      jobTitle: "Cookie Artist",
-      description: "Cookie artist creating handmade sugar cookie art and faux food wall sculptures",
-      knowsAbout: ["jumbo cookie wall art", "sugar cookie art", "faux food sculpture", "art cookies wall sculpture"],
-    },
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Daytona Beach",
-      addressRegion: "FL",
-      addressCountry: "US",
-    },
-    sameAs: [site.instagram, site.etsy],
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: site.stats.rating,
-      reviewCount: site.stats.reviews,
-      bestRating: "5",
-      worstRating: "1",
-    },
-  };
-
   const websiteSchema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
@@ -131,8 +100,7 @@ function HomeJsonLd() {
     url: siteUrl,
     description: "Jumbo cookie wall art and 3D cookie sculptures by cookie artist Erynn. Handmade art cookies wall sculpture pieces and faux food wall art.",
     publisher: {
-      "@type": "Organization",
-      name: site.name,
+      "@id": "https://joirush.com/#organization",
     },
   };
 
@@ -144,8 +112,7 @@ function HomeJsonLd() {
     description: "Daytona Beach cookie artist creating handmade jumbo cookie wall art, sugar cookie wall sculptures, and faux food wall decor",
     url: getAbsoluteUrl("/about/"),
     worksFor: {
-      "@type": "Organization",
-      name: site.name,
+      "@id": "https://joirush.com/#organization",
     },
     knowsAbout: [
       "jumbo cookie wall art",
@@ -180,10 +147,6 @@ function HomeJsonLd() {
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
-      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}

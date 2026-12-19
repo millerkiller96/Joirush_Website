@@ -96,12 +96,18 @@ function ProductJsonLd({ product }: { product: NonNullable<ReturnType<typeof get
       "@type": "Brand",
       name: site.name,
     },
-    category: "Cookie Art",
+    category:
+      product.slug === "cookie-ice-cream-sandwich"
+        ? "3D Dessert Wall Art Sculpture"
+        : "Cookie Art",
     additionalProperty: [
       { "@type": "PropertyValue", name: "Art Type", value: "Sugar Cookie Wall Sculpture" },
       { "@type": "PropertyValue", name: "Artist", value: "Erynn" },
       { "@type": "PropertyValue", name: "Style", value: "Faux Food Wall Art" },
       { "@type": "PropertyValue", name: "Weight", value: "2 to 4 lbs" },
+      ...(product.slug === "cookie-ice-cream-sandwich"
+        ? [{ "@type": "PropertyValue", name: "Decor Style", value: "Fake Food Wall Decor" }]
+        : []),
     ],
     offers: {
       "@type": "Offer",

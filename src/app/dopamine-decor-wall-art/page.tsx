@@ -140,6 +140,17 @@ export default function DopamineDecorWallArtPage() {
         ],
       },
       {
+        "@type": "ItemList",
+        name: "Dopamine Wall Art",
+        numberOfItems: orderedProducts.length,
+        itemListElement: orderedProducts.map((product, index) => ({
+          "@type": "ListItem",
+          position: index + 1,
+          name: product.shortName,
+          url: `https://joirush.com/product/${product.slug}/`,
+        })),
+      },
+      {
         "@type": "FAQPage",
         mainEntity: faqs.map((faq) => ({
           "@type": "Question",

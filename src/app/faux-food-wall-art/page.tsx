@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     absolute: "Fake Food Decor | Handmade Faux Food Wall Art | JOIRUSH",
   },
   description:
-    "Fake food decor that looks fresh baked. Handmade faux food decor: jumbo cookies from $70 and a 20 by 20 inch ice cream sandwich. Free U.S. shipping.",
+    "Fake food wall decor that looks fresh baked. Handmade faux food: jumbo cookies from $70 and a 20 by 20 inch ice cream sandwich. Free U.S. shipping.",
   keywords: [
     "fake food decor",
     "faux food decor",
@@ -75,7 +75,7 @@ const faqs = [
   {
     question: "How does Erynn make JOIRUSH faux food wall art look like real baked cookies?",
     answer:
-      "Artist Erynn hand sculpts each piece of fake food in her Daytona Beach, FL studio using expanding spray foam over a sturdy wood base. Once cured, she layers custom mixed warm golden, cocoa, and candy acrylic paints to create realistic fake food texture that never melts, crumbs, or fades.",
+      "Artist Erynn hand sculpts each piece of fake food wall decor in her Daytona Beach, FL studio using expanding spray foam over a sturdy wood base. Once cured, she layers custom mixed warm golden, cocoa, and candy acrylic paints to create realistic fake food texture that never melts, crumbs, or fades.",
   },
   {
     question: "Will fake cookies or fake ice cream wall art attract bugs or spoil?",
@@ -142,6 +142,17 @@ export default function FauxFoodWallArtPage() {
         ],
       },
       {
+        "@type": "ItemList",
+        name: "Fake Food Decor and Faux Food Wall Art",
+        numberOfItems: orderedProducts.length,
+        itemListElement: orderedProducts.map((product, index) => ({
+          "@type": "ListItem",
+          position: index + 1,
+          name: product.shortName,
+          url: `https://joirush.com/product/${product.slug}/`,
+        })),
+      },
+      {
         "@type": "FAQPage",
         mainEntity: faqs.map((faq) => ({
           "@type": "Question",
@@ -186,7 +197,7 @@ export default function FauxFoodWallArtPage() {
               </h1>
               <Buy4Banner className="mt-5" />
               <p className="mt-4 text-base sm:text-lg leading-relaxed text-cocoa/85">
-                Great <strong>fake food decor</strong> makes everyone do a happy double take. In her Daytona Beach, FL studio, artist Erynn hand sculpts oversized <strong>fake cookies</strong> and <strong>fake ice cream</strong> from lightweight spray foam and layers of warm acrylic paint so every piece of <strong>faux food decor</strong> looks fresh from the oven. It never melts, crumbs, or spoils, and it is not edible.
+                Great <strong>fake food wall decor</strong> makes everyone do a happy double take. In her Daytona Beach, FL studio, artist Erynn hand sculpts oversized <strong>fake cookies</strong> and <strong>fake ice cream</strong> from lightweight spray foam and layers of warm acrylic paint so every piece of <strong>faux food decor</strong> looks fresh from the oven. It never melts, crumbs, or spoils, and it is not edible.
               </p>
               <p className="mt-3 text-sm sm:text-base leading-relaxed text-cocoa/80">
                 Unlike tiny plastic kitchen magnets or heavy resin props, each JOIRUSH piece of <strong>faux food wall art</strong> is a 14 to 16 inch cookie or a 20 by 20 inch ice cream sandwich, built for home walls. Hang our <strong>realistic fake food</strong> in your kitchen, bedroom, apartment, or home studio in seconds on a single nail or hook.

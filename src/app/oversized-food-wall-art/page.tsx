@@ -65,7 +65,7 @@ const faqs = [
   {
     question: "What is a food sculpture for the wall?",
     answer:
-      "A food sculpture for the wall is three dimensional art shaped like a larger than life treat. People also call it oversized food wall art. At JOIRUSH, every food sculpture is a handmade 14 to 16 inch cookie or a 20 by 20 inch ice cream sandwich crafted in Daytona Beach, FL by artist Erynn. It blends realistic faux food texture with joyful pop art sculpture energy for kitchens, dining rooms, bedrooms, apartments, and home studios.",
+      "Food sculpture wall art is three dimensional art shaped like a larger than life treat. People also call it oversized food wall art. At JOIRUSH, every 3D food wall sculpture is a handmade 14 to 16 inch cookie or a 20 by 20 inch ice cream sandwich crafted in Daytona Beach, FL by artist Erynn. It blends realistic faux food texture with joyful pop art sculpture energy for kitchens, dining rooms, bedrooms, apartments, and home studios.",
   },
   {
     question: "What are JOIRUSH fake food wall sculptures made of?",
@@ -128,6 +128,17 @@ export default function OversizedFoodWallArtPage() {
         ],
       },
       {
+        "@type": "ItemList",
+        name: "Food Sculpture Wall Art",
+        numberOfItems: products.length,
+        itemListElement: products.map((product, index) => ({
+          "@type": "ListItem",
+          position: index + 1,
+          name: product.shortName,
+          url: `https://joirush.com/product/${product.slug}/`,
+        })),
+      },
+      {
         "@type": "FAQPage",
         mainEntity: faqs.map((faq) => ({
           "@type": "Question",
@@ -172,7 +183,7 @@ export default function OversizedFoodWallArtPage() {
               </h1>
               <Buy4Banner className="mt-5" />
               <p className="mt-4 text-base sm:text-lg leading-relaxed text-cocoa/85">
-                Flat prints blend into the background. A handmade <strong>food sculpture</strong> turns a plain wall into the happiest spot in your home. Each JOIRUSH piece of <strong>food wall art</strong> is a 14 to 16 inch cookie or a 20 by 20 inch ice cream sandwich, sculpted from lightweight foam on a wood base and hand painted in Daytona Beach, FL by artist Erynn to look warm, golden, and fresh from the oven.
+                Flat prints blend into the background. Handmade <strong>food sculpture wall art</strong> turns a plain wall into the happiest spot in your home. Each JOIRUSH <strong>3D food wall sculpture</strong> is a 14 to 16 inch cookie or a 20 by 20 inch ice cream sandwich, sculpted from lightweight foam on a wood base and hand painted in Daytona Beach, FL by artist Erynn to look warm, golden, and fresh from the oven.
               </p>
               <p className="mt-3 text-sm sm:text-base leading-relaxed text-cocoa/80">
                 Whether you love realistic <strong>faux food</strong>, playful <strong>fake food</strong> display pieces, or bold <strong>pop art sculpture</strong> for your kitchen, apartment, bedroom, or home studio, our <strong>oversized food wall art</strong> hangs in seconds from a single standard hook or nail.

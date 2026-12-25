@@ -513,8 +513,8 @@ export const products: Product[] = [
       "This cookie is about 16 inches across, big enough to be the star of a kitchen or coffee bar wall. It weighs only 2 to 4 lbs.",
       [
         {
-          question: "Will my Christmas cookie arrive in time for Christmas?",
-          answer: "Each Christmas cookie is made by hand after you order and ships within 14 days, then needs a few more days in the mail. For a Christmas gift, plan about three weeks ahead. If you order later than that, your cookie may arrive after Christmas. Running late? Message us before you order and we will tell you what is possible.",
+          question: "When should I order a Christmas cookie for winter decor or holiday gifting?",
+          answer: "Each Christmas cookie wall art piece is made by hand after you order and ships within 14 days. U.S. shipping is free. You can hang it for cozy winter decor now, or plan ahead for next holiday season. Message us before you order if you have a date in mind.",
         },
         {
           question: "Can I keep this Christmas cookie up after the holidays?",

@@ -78,8 +78,8 @@ const data: BlogPostStructuredData = {
   },
   "faqs": [
     {
-      "question": "When should I order a Christmas cookie for a gift?",
-      "answer": "Each cookie is made by hand after you order and ships within 14 days. Then it needs a few days in the mail. Plan about three weeks before Christmas. If you order later than that, it may arrive after Christmas. Running late? Message us before you order and we will tell you what is possible."
+      "question": "When should I order a Christmas cookie for winter decor or a gift?",
+      "answer": "Each Christmas cookie wall art piece is made by hand after you order. It ships in 14 days. U.S. shipping is free. Hang it for cozy winter decor now. You can also plan ahead for next holiday season."
     },
     {
       "question": "How big is the Jumbo Christmas Cookie?",

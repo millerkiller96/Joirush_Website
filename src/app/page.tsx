@@ -266,11 +266,11 @@ export default function HomePage() {
             ))}
           </div>
           <p className="mt-8 text-center text-sm text-chocolate-mid">
-            Shopping for the holidays? Our{" "}
+            Want cozy winter kitchen decor that stays bright all season? Our{" "}
             <Link href="/product/jumbo-christmas-cookie/" className="font-medium text-pink hover:underline">
               Christmas cookie wall art
             </Link>{" "}
-            is a 16 inch 3D holiday cookie that makes a fun gift. Plan about three weeks ahead for Christmas.
+            is a 16 inch 3D holiday cookie you can hang now, or plan ahead for next holiday season.
           </p>
         </section>
 

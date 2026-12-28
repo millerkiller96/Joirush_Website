@@ -803,9 +803,9 @@ export const products: Product[] = [
     upsellPairPrice: 160,
     tagline: "Loud. Pink. Unapologetic. The main character cookie art.",
     description:
-      "Hot pink dough. Candy confetti. Dark chocolate chunks. This sugar cookie wall sculpture screams 'I have a personality.' Maximalist, playful, and completely unapologetic cookie art. For rooms that are already bold and people who don't do subtle. The main character art cookie of the collection.",
+      "Hot pink dough. Candy confetti. Dark chocolate chunks. This pink cookie wall art screams 'I have a personality.' Maximalist, playful, and completely unapologetic cookie art. For rooms that are already bold and people who don't do subtle. The main character art cookie of the collection. A pink jumbo cookie is a sweet Valentine's Day gift that lasts, so plan about three weeks ahead because each piece is handmade to order and ships in 14 days.",
     metaDescription:
-      "Hot pink M&M jumbo cookie wall art, handmade from spray foam and acrylic. A bold statement piece for maximalist rooms.",
+      "Hot pink cookie wall art, handmade from spray foam and acrylic. A bold 16 inch statement piece for maximalist rooms.",
     details: [
       "Hot pink cookie canvas finish that is impossible to ignore",
       "Candy and chocolate accents",

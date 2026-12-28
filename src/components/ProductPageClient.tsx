@@ -61,6 +61,16 @@ const productGuideLinks: Record<string, { href: string; label: string }[]> = {
       label: "The story behind the classic chocolate chip cookie",
     },
   ],
+  "hot-pink-mm-cookie": [
+    {
+      href: "/pink-wall-art/",
+      label: "Shop pink cookie wall art",
+    },
+    {
+      href: "/blog/pink-kitchen-coquette-room-decor-cookie-wall-art/",
+      label: "Pink kitchen and coquette room ideas",
+    },
+  ],
 };
 
 function FAQAccordion({ faqs }: { faqs: { question: string; answer: string }[] }) {
@@ -247,6 +257,22 @@ export function ProductPageClient({ product, related }: ProductPageClientProps) 
                     fake food wall decor
                   </Link>{" "}
                   that never melts.
+                </p>
+              )}
+              {product.slug === "hot-pink-mm-cookie" && (
+                <p className="mt-4 text-lg leading-relaxed text-chocolate-mid">
+                  See more{" "}
+                  <Link href="/pink-wall-art/" className="font-medium text-pink hover:underline">
+                    pink cookie wall art
+                  </Link>
+                  , or read ideas for a{" "}
+                  <Link
+                    href="/blog/pink-kitchen-coquette-room-decor-cookie-wall-art/"
+                    className="font-medium text-pink hover:underline"
+                  >
+                    pink kitchen and coquette room
+                  </Link>
+                  .
                 </p>
               )}
             </div>

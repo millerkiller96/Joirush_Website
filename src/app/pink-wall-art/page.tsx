@@ -9,10 +9,10 @@ import Buy4Banner from "@/components/Buy4Banner";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Pink Wall Art | 3D Cookie Sculptures | JOIRUSH",
+    absolute: "Pink Cookie Wall Art | 3D Sculptures | JOIRUSH",
   },
   description:
-    "Handmade pink wall art by JOIRUSH. Sweet 3D cookie sculptures for pink room decor and coquette spaces. Free U.S. shipping.",
+    "Pink cookie wall art by JOIRUSH. Handmade 3D cookie sculptures for pink rooms, kitchens, and coquette spaces. Free U.S. shipping.",
   keywords: [
     "pink wall art",
     "pink room decor",
@@ -32,9 +32,9 @@ export const metadata: Metadata = {
     canonical: "/pink-wall-art/",
   },
   openGraph: {
-    title: "Pink Wall Art | Pink Room Decor, Coquette & Pink Kitchen Art | JOIRUSH",
+    title: "Pink Cookie Wall Art | 3D Sculptures | JOIRUSH",
     description:
-      "Handmade 14 to 16 inch 3D cookie wall sculptures for pink room decor, pink kitchen decor, coquette room decor, danish pastel, and y2k room decor. Free U.S. shipping.",
+      "Handmade pink cookie wall art. 14 to 16 inch 3D cookie sculptures for pink rooms, kitchens, coquette spaces, and pastel decor. Free U.S. shipping.",
     url: "https://joirush.com/pink-wall-art/",
     type: "website",
     images: [
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pink Wall Art | Pink Room Decor & Pink Cookie Wall Art | JOIRUSH",
+    title: "Pink Cookie Wall Art | 3D Sculptures | JOIRUSH",
     description:
       "Handmade 14 to 16 inch 3D pink cookie wall art for bedrooms, kitchens, dorms, and coquette or pastel spaces. Free U.S. shipping.",
     images: ["/images/products/hot-pink-mm.jpg"],
@@ -90,6 +90,11 @@ const faqs = [
     answer:
       "Yes. In addition to our 3D wall sculptures, you can explore our handmade Y2K jewelry collection featuring nostalgic beads, charms, and sweet statement pieces.",
   },
+  {
+    question: "When should I order a pink cookie for Valentine's Day?",
+    answer:
+      "About three weeks before February 14. Later orders may arrive after Valentine's Day.",
+  },
 ];
 
 export default function PinkWallArtPage() {
@@ -103,9 +108,9 @@ export default function PinkWallArtPage() {
       {
         "@type": "CollectionPage",
         "@id": "https://joirush.com/pink-wall-art/",
-        name: "Pink Wall Art | Pink Room Decor, Pink Kitchen & Coquette Wall Art",
+        name: "Pink Cookie Wall Art | Pink Room Decor, Pink Kitchen & Coquette Wall Art",
         description:
-          "Handmade 3D pink wall art and pink cookie wall sculptures for pink room decor, pink kitchen decor, coquette room decor, danish pastel, and y2k room decor by JOIRUSH.",
+          "Handmade pink cookie wall art and 3D cookie sculptures for pink room decor, pink kitchen decor, coquette room decor, danish pastel, and y2k room decor by JOIRUSH.",
         url: "https://joirush.com/pink-wall-art/",
         isPartOf: {
           "@type": "WebSite",
@@ -191,7 +196,7 @@ export default function PinkWallArtPage() {
                 Pink Wall Art • Coquette &amp; Danish Pastel • Y2K Room Decor
               </p>
               <h1 className="mt-2 font-display text-3xl sm:text-5xl font-semibold tracking-tight text-espresso">
-                Pink Wall Art &amp; Sweet 3D Cookie Room Decor
+                Pink Cookie Wall Art &amp; Sweet 3D Room Decor
               </h1>
               <Buy4Banner className="mt-5" />
               <p className="mt-4 text-base sm:text-lg leading-relaxed text-cocoa/85">
@@ -257,7 +262,7 @@ export default function PinkWallArtPage() {
               1. Y2K Room Decor &amp; Hot Pink Statements
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-cocoa/85">
-              Channel nostalgic 2000s pop energy with our 16 inch <Link href="/product/hot-pink-mm-cookie/" className="font-medium text-caramel underline">Hot Pink M&amp;M Cookie</Link>. Its vibrant pink sculpted dough and glossy candy shells make it the ultimate centerpiece for <strong>y2k room decor</strong> and <strong>girly room decor</strong>, especially paired with our handmade <Link href="/jewelry/" className="font-medium text-caramel underline">Y2K Jewelry</Link>.
+              Channel nostalgic 2000s pop energy with our 16 inch <Link href="/product/hot-pink-mm-cookie/" className="font-medium text-caramel underline">Hot Pink M&amp;M Cookie</Link>. Its vibrant pink sculpted dough and glossy candy shells make this <strong>pink cookie wall art</strong> the centerpiece for <strong>y2k room decor</strong> and <strong>girly room decor</strong>, especially paired with our handmade <Link href="/jewelry/" className="font-medium text-caramel underline">Y2K Jewelry</Link>.
             </p>
           </div>
 
@@ -278,6 +283,15 @@ export default function PinkWallArtPage() {
               Style a sweet pink coffee bar with the <Link href="/product/cookie-ice-cream-sandwich/" className="font-medium text-caramel underline">Cookie Ice Cream Sandwich</Link> and <Link href="/product/rainbow-candy-cookie/" className="font-medium text-caramel underline">Rainbow Candy Cookie</Link>. Buy 4 or more cookies from the <Link href="/catalogue/" className="font-medium text-caramel underline">catalogue</Link> and get 10% off each cookie.
             </p>
           </div>
+        </section>
+
+        <section className="mt-16 rounded-3xl border border-caramel/20 bg-warm-white p-8 sm:p-10">
+          <h2 className="font-display text-2xl sm:text-3xl font-semibold text-espresso">
+            A Sweet Valentine&apos;s Day Gift
+          </h2>
+          <p className="mt-4 text-sm sm:text-base leading-relaxed text-cocoa/85">
+            A pink jumbo cookie is a sweet Valentine&apos;s Day gift that lasts. It stays on the wall long after the flowers fade. Plan about three weeks ahead because each piece is handmade to order and ships in 14 days.
+          </p>
         </section>
 
         <section className="mt-16">

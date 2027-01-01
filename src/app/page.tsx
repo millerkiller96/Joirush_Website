@@ -272,6 +272,13 @@ export default function HomePage() {
             </Link>{" "}
             is a 16 inch 3D holiday cookie you can hang now, or plan ahead for next holiday season.
           </p>
+          <p className="mt-3 text-center text-sm text-chocolate-mid">
+            Shopping for Valentine&apos;s Day? Our{" "}
+            <Link href="/pink-wall-art/" className="font-medium text-pink hover:underline">
+              pink cookie wall art
+            </Link>{" "}
+            makes a sweet gift. Order about three weeks before February 14.
+          </p>
         </section>
 
         <section className="mx-auto max-w-7xl px-5 py-8 md:px-8">

@@ -1,7 +1,14 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import Link from "next/link";
 import { site } from "@/data/site";
 import { siteUrl, getAbsoluteUrl } from "@/lib/seo";
+
+type FaqItem = {
+  question: string;
+  answer: string;
+  answerNode?: ReactNode;
+};
 
 export const metadata: Metadata = {
   title: "Jumbo Cookie Wall Art FAQ",
@@ -19,7 +26,7 @@ export const metadata: Metadata = {
   },
 };
 
-const faqs = [
+const faqs: FaqItem[] = [
   {
     question: "What is jumbo cookie wall art?",
     answer:
@@ -49,6 +56,24 @@ const faqs = [
     question: "How long does shipping take?",
     answer:
       `Every cookie sculpture is handmade to order and ships within 14 days from ${site.shipsFrom}. U.S. shipping is always free.`,
+  },
+  {
+    question: "Can I get a cookie in time for Valentine's Day?",
+    answer:
+      "Yes! Every cookie is handmade just for you and ships within 14 days. Order about three weeks before February 14 so it arrives in time. Our pink cookie wall art and Hot Pink M&M Cookie make sweet Valentine's gifts.",
+    answerNode: (
+      <>
+        Yes! Every cookie is handmade just for you and ships within 14 days. Order about three weeks before February 14 so it arrives in time. Our{" "}
+        <Link href="/pink-wall-art/" className="text-pink hover:underline">
+          pink cookie wall art
+        </Link>{" "}
+        and{" "}
+        <Link href="/product/hot-pink-mm-cookie/" className="text-pink hover:underline">
+          Hot Pink M&amp;M Cookie
+        </Link>{" "}
+        make sweet Valentine&apos;s gifts.
+      </>
+    ),
   },
   {
     question: "Do you offer custom orders?",
@@ -110,7 +135,7 @@ export default function FAQPage() {
           {faqs.map((faq) => (
             <div key={faq.question} className="rounded-2xl bg-cream p-6">
               <dt className="font-display text-lg text-chocolate">{faq.question}</dt>
-              <dd className="mt-2 text-sm leading-relaxed text-chocolate-mid">{faq.answer}</dd>
+              <dd className="mt-2 text-sm leading-relaxed text-chocolate-mid">{faq.answerNode ?? faq.answer}</dd>
             </div>
           ))}
         </dl>
